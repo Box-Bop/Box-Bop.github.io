@@ -1,5 +1,13 @@
 const personalTimeline = [
 	{
+		year: "09.2025 — 09.2026",
+		title: "Mover & Driver — Oslo Transport og Flytteservice AS",
+		description: `
+		Relocation services in Oslo: drove the moving truck and carried out residential and office moves as part of a small crew, loading and unloading, disassembling and reassembling furniture, and handling customers professionally on site. Physical work undertaken abroad; working language English.
+		`,
+		done: true,
+	},
+	{
 		year: "07.2023 — 06.2024",
 		title: "Military Service — Estonian Defence Forces",
 		description: `
